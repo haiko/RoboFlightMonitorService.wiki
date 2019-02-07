@@ -1,1 +1,0 @@
-![architecture](https://cloudcraft.co/view/669db1cf-f6da-4739-807c-484fa31ceaf7?key=RhZ4fpcDOdujke46j2-EkA&interactive=true&embed=true)
